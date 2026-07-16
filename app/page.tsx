@@ -8,6 +8,8 @@ export default function Home() {
       <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
         <a href="/practice" style={linkStyle("#000")}>Chunk 1 — Server vs Client</a>
         <a href="/practice/02" style={linkStyle("purple")}>Chunk 2 — Props & State</a>
+        <a href="/practice/04" style={linkStyle("orange")}>Chunk 4 — ES6 & Arrays</a>
+        <a href="/practice/05" style={linkStyle("crimson")}>Chunk 5 — DOM & Events</a>
       </div>
 
       <h2 style={{ marginTop: "24px", fontSize: "18px" }}>Interview — Daily 10 Q</h2>
