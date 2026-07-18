@@ -28,6 +28,9 @@ export function ArrayMethodsDemo() {
   const discount: number | null = null;
   const finalDiscount = discount ?? 10;
 
+  // reduce — total price of in-stock products
+  const totalInStock = inStock.reduce((sum, p) => sum + p.price, 0);
+
   return (
     <div style={{ border: "2px solid orange", padding: "16px", fontSize: "14px" }}>
       <p><strong>ES6 + ARRAY METHODS</strong></p>
@@ -39,6 +42,7 @@ export function ArrayMethodsDemo() {
       <p><strong>destructure →</strong> first: {first}, second: {second}</p>
       <p><strong>object destructure →</strong> {topName} = ${topPrice}</p>
       <p><strong>?? default →</strong> discount: {finalDiscount}%</p>
+      <p><strong>reduce (inStock total) →</strong> ${totalInStock}</p>
     </div>
   );
 }
